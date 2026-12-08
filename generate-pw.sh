@@ -16,7 +16,7 @@ if [ "$#" -eq 0 ]; then
     exit 1
 fi
 
-IMAGE="${TOR_IMAGE:-lnliz/tor:v0.4.9.11}"
+IMAGE="${TOR_IMAGE:-lnliz/tor:v0.4.9.18}"
 TORPASSWORD="$(docker run --rm --name torpasswd "$IMAGE" --hash-password "$1")"
 
 echo "Add to your torrc config"

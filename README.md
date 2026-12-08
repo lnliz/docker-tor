@@ -16,6 +16,7 @@ Tor service as a docker container, supporting multiple platforms/architectures (
 
 > **NOTE:** For an always up-to-date list see: https://hub.docker.com/r/lnliz/tor/tags
 
+* `v0.4.9.18`
 * `v0.4.9.15`
 * `v0.4.9.14`
 * `v0.4.9.11`
@@ -39,7 +40,7 @@ docker run --rm -d \
             -v "$PWD/torrc:/etc/tor/torrc:ro" \
             -v tor-data:/var/lib/tor \
             -v tor-control:/var/run/tor \
-            lnliz/tor:v0.4.9.15
+            lnliz/tor:v0.4.9.18
 ```
 
 ### Docker-compose
@@ -51,7 +52,7 @@ To connect Bitcoin Core to Tor, put both services on the same Compose network:
 ```yaml
 services:
     tor:
-        image: lnliz/tor:v0.4.9.15
+        image: lnliz/tor:v0.4.9.18
         container_name: tor
         volumes:
             - ./torrc:/etc/tor/torrc:ro
@@ -82,7 +83,7 @@ You can mount your own `torrc` instead of the supplied one:
 ```yaml
 services:
     tor:
-        image: lnliz/tor:v0.4.9.15
+        image: lnliz/tor:v0.4.9.18
         volumes:
             - ./host-directory/torrc:/etc/tor/torrc:ro
 ```
@@ -92,7 +93,7 @@ services:
 ```bash
 docker run --rm \
             --name tor \
-            lnliz/tor:v0.4.9.15 \
+            lnliz/tor:v0.4.9.18 \
             --hash-password passwordtogenerate
 ```
 

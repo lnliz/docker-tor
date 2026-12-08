@@ -1,6 +1,6 @@
 services:
     tor:
-        image: lnliz/tor:v0.4.9.15
+        image: lnliz/tor:v0.4.9.18
         container_name: tor
         ports:
             - "127.0.0.1:9050:9050"
